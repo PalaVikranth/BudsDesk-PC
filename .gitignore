@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.buildenv/
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.exe
+*.log
+*.zip
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
